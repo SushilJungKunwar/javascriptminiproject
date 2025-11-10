@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student fill up form</title>
+</head>
+
+<body>
+    <form>
+        <fieldset>
+            <legend>input Type validation without javascript</legend>
+            <label for="Text">Username:</label>
+            <input type="text" placeholder="Enter Text">
+            <br><br>
+            <label for="text">Disabled:</label>
+            <input type="text" name="" id="">
+            <br><br>
+            <label for="Text">Hidden:</label>
+            <br><br>
+            <label for="readonly">Readonly:</label>
+            <input type="text" name="readonly" value="Cannot change">
+            <br><br>
+            <label for="Color">color:</label>
+            <input type="color">
+            <br><br>
+            <label for="pwd">Password</label>
+            <input type="password" id="pwd" name="password"><br><br>
+            <label for="Number">Number:</label>
+            <input type="Number" placeholder="1-1000">
+            <br><br>
+            <label for="Date">Date</label>
+            <input type="Date">
+            <br><br>
+            <label for="Datetime-local">Datetime-local</label>
+            <input type="Datetime-local">
+            <br><br>
+            <label for="image">image:</label>
+            <br>
+            <img src="download.png" alt="">
+            <br>
+            <label for="Age">Age:</label>
+            <input type="range" id="range" name="range" min="0" max="100" value="100"
+                oninput="rangeOutput.value = this.value">
+            <output name="rangeOutput" id="rangeOutput">100</output>
+            <br><br>
+            <label for="Week">Week:</label><br>
+            <input type="Week" id="week" name="week">
+            <br><br>
+            <label for="Time">Time:</label><br>
+            <input type="Time" id="Time" name="Time">
+            <br><br>
+            <label for="URL">URL:</label>
+            <input type="URL" id="URL" name="URL" placeholder="https//example.com">
+            <br><br>
+            <label for="checkbox">Checkbox:</label><br>
+            <input type="checkbox" name="checkbox" id="checkbox" value="checkedValue">
+            <label for="text">I accept all the terms and Condition</label><br><br>
+            <label for="Radio">Radio:</label><br>
+            <input type="radio" id="html" name="fav_language" value="HTML">
+            <label for="html">Option 1</label><br>
+            <input type="radio" id="css" name="fav_language" value="CSS">
+            <label for="css">Option 2</label><br><br>
+            <label for="Text">(Dataset)Choose your browser from list:</label><br>
+            <input type="text"><br><br>
+            <label for="text">Choose your fruit:</label>
+            <select name="pl" id=""></select>
+
+        </fieldset>
+
+    </form>
+
+</body>
+
+</html>
